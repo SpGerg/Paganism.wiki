@@ -26,30 +26,6 @@ function string Fox() > lol, lul
   return <lol value>, <lul value>
 end
 ```
-Complete example:
-```cs
-function string example() > name, surname
-  name = "someting"
-  surname = "something else"
-  return
-end
-
-print(example().name) -> "something";
-
-// BUT 
-function string example() > name, surname
-  name = "someting"
-  return
-end
-// ERROR -> surname cannot be null
-
-// SO 
-function string example() > name, ?surname // or surname?
-  name = "someting"
-  return
-end
-// No error
-```
 
 ## Anonymous functions
 ```csharp
