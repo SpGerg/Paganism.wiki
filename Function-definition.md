@@ -62,5 +62,5 @@ string Fox = "Nuh uh"
   return Input.Replace("uh", "u");
 end
 
-Fox.Bruh() => Nuh u
+Fox.Bruh() => Nu u
 ```
