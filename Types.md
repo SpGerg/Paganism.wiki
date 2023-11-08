@@ -10,8 +10,8 @@ Var can have one of these types, sometimes (like in function args or return type
 + null/void/none
 ```
 
-## Mixed type
-The `mixed` type is a type that includes every type except for `null`.<br>
+## Any type
+The `any` type is a type that includes every type except for `null`.<br>
 
 ## Null
 To add the null type you can simply add the `?` char in the type, like `?string` or `string?`.<br><br>
